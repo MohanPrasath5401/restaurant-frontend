@@ -1,0 +1,43 @@
+/* frontend/src/pages/ProfilePage.css */
+
+.profile-header {
+    @apply text-center mb-12;
+}
+
+.profile-card {
+    @apply bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 overflow-hidden;
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.profile-card-header {
+    @apply text-xl font-bold text-gray-800 p-4 bg-gray-50 border-b border-gray-200;
+}
+
+.action-button {
+    @apply inline-block px-6 py-3 rounded-lg font-semibold text-white transition-all duration-300 no-underline text-center;
+    background: #8b0000;
+    box-shadow: 0 2px 4px rgba(139, 0, 0, 0.2);
+}
+
+.action-button:hover {
+    background: #a30000;
+}
+
+.action-button.primary {
+    @apply bg-green-500 hover:bg-green-600; /* Special style for the admin button */
+    box-shadow: 0 2px 4px rgba(39, 174, 96, 0.2);
+}
+
+.action-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.animation-fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

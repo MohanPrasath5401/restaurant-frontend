@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global dark mode helpers - only basic ones that aren't covered in main styles */
+body.dark {
+  background: #121212;
+  color: #f0f0f0;
+}
+
+/* Ensure smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Prevent layout breaking on zoom */
+html, body {
+  min-width: 320px;
+  overflow-x: auto;
+}
+
+/* Ensure proper box-sizing for all elements */
+*, *::before, *::after {
+  box-sizing: border-box;
+}

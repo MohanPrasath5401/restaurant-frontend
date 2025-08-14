@@ -1,0 +1,44 @@
+/* frontend/src/pages/CartPage.css */
+
+.cart-item-card {
+  @apply bg-white rounded-lg shadow-md p-4 flex items-center gap-4 transition-all duration-300;
+  opacity: 0;
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.cart-item-image {
+  @apply w-20 h-20 rounded-md flex-shrink-0;
+  /* 
+    This is the magic for your images. 
+    It ensures the image covers the 20x20 box without distortion, cropping as needed.
+  */
+  object-fit: cover;
+}
+
+.cart-remove-button {
+  @apply bg-gray-200 text-gray-600 w-8 h-8 rounded-full flex items-center justify-center transition-all duration-300 hover:bg-red-500 hover:text-white font-bold text-xl;
+}
+
+.order-summary-card {
+  @apply bg-white rounded-lg shadow-lg p-6 sticky top-24; /* Sticky makes it stay in view on scroll */
+  animation: fadeIn 0.6s ease-out 0.3s forwards;
+  opacity: 0;
+}
+
+/* This is a simple animation from your other pages to ensure consistency */
+.animation-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Dark mode overrides */
+body.dark .cart-item-card,
+body.dark .order-summary-card {
+  background: #1e1e1e;
+  border: 1px solid #333;
+  color: #f0f0f0;
+}

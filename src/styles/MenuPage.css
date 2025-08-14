@@ -1,0 +1,15 @@
+/* frontend/src/pages/MenuPage.css */
+
+/*
+  This ensures that the card starts invisible and then animates in.
+  The 'forwards' keyword keeps it visible after the animation ends.
+*/
+.product-card {
+  opacity: 0;
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/*
+  You already have a 'fadeInUp' animation defined in your styles.css,
+  so we don't need to redefine it here. This component will automatically use it.
+*/

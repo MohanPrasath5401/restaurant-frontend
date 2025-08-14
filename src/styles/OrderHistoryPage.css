@@ -1,0 +1,37 @@
+/* frontend/src/pages/OrderHistoryPage.css */
+
+.order-item-card {
+  @apply bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden transform hover:-translate-y-1 border border-gray-200;
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.order-item-header {
+  @apply flex justify-between items-center p-4 md:p-6 cursor-pointer;
+  transition: background-color 0.3s ease;
+}
+
+.order-item-header:hover {
+  @apply bg-orange-50;
+}
+
+.collapse-icon {
+  @apply text-orange-500 text-xl;
+  transition: transform 0.3s ease-out;
+}
+
+.collapse-icon.expanded {
+  transform: rotate(180deg);
+}
+
+.order-details {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-out, padding 0.5s ease-out;
+  @apply px-4 md:px-6;
+}
+
+.order-details.expanded {
+  max-height: 500px; /* Adjust as needed for max items */
+  @apply pb-4 md:pb-6;
+  border-top: 1px solid #f0f0f0;
+}

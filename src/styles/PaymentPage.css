@@ -1,0 +1,36 @@
+/* frontend/src/pages/PaymentPage.css */
+
+/* Hide the default radio button */
+.payment-method-option input[type="radio"] {
+    @apply opacity-0 w-0 h-0;
+}
+
+.payment-details-container {
+    min-height: 150px; /* Reserve space to prevent layout shift during animation */
+}
+
+/* Base styles for the animation container */
+.form-fields-container {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+}
+
+/* The state when the animation should start */
+.form-fields-container.animation-slide-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.animation-fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

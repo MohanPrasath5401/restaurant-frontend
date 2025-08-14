@@ -1,0 +1,168 @@
+/* frontend/src/components/layout/Layout.css */
+
+/* --- Navbar Styles --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #8b0000;
+  color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.navbar-brand {
+  font-family: 'Georgia', serif;
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #a30000;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  gap: 1.5rem;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 0.5rem 0;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover { 
+  text-decoration: underline; 
+}
+
+.navbar-logout-btn {
+  background-color: transparent;
+  color: #fff;
+  border: 2px solid #a30000;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar-logout-btn:hover {
+  background-color: #a30000;
+  color: #fff;
+}
+
+.theme-toggle-btn {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 6px 12px;
+}
+
+/* --- Footer Styles --- */
+.footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin-bottom: 20px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer-columns div { 
+  flex: 1; 
+  padding: 10px; 
+  min-width: 200px; 
+}
+
+.footer-columns a { 
+  color: #fff; 
+  text-decoration: none; 
+}
+
+.footer-columns a:hover { 
+  text-decoration: underline; 
+}
+
+.social-icons a { 
+  margin: 0 8px; 
+  font-size: 24px; 
+  color: #fff; 
+  transition: color 0.3s; 
+}
+
+.social-icons a:hover { 
+  color: #8b0000; 
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #444;
+}
+
+.footer-bottom p {
+  color: #ccc;
+}
+
+/* --- Responsive Design for Mobile --- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .navbar-links {
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .footer-columns {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .footer-columns div {
+    min-width: auto;
+    margin-bottom: 1rem;
+  }
+}

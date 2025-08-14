@@ -1,0 +1,64 @@
+/* frontend/src/pages/AdminDashboard.css */
+
+.admin-tabs {
+  @apply flex border-b border-gray-200 mb-8;
+}
+
+.admin-tab {
+  @apply px-6 py-3 font-semibold text-gray-500 border-b-2 border-transparent -mb-px transition-all duration-300 cursor-pointer;
+}
+
+.admin-tab:hover {
+  @apply text-orange-500;
+}
+
+.admin-tab.active {
+  @apply text-orange-600 border-orange-500;
+}
+
+/* Container for the active tab's content */
+.admin-tab-content {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Re-using your card and form styles for consistency */
+.reservation-list .reservation-item:last-child {
+  @apply border-b-0;
+}
+
+/* Button styles specific to the admin reservation manager */
+.reservation-actions button {
+  @apply px-4 py-2 text-sm font-semibold rounded-lg transition-all duration-300 mr-2;
+}
+
+.reservation-actions .confirm-btn {
+  @apply bg-green-500 hover:bg-green-600 text-white;
+}
+
+.reservation-actions .cancel-btn {
+  @apply bg-red-500 hover:bg-red-600 text-white;
+}
+
+/* A subtle fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Dark mode overrides */
+body.dark .admin-tabs {
+  border-bottom-color: #444;
+}
+
+body.dark .admin-tab {
+  color: #bbb;
+}
+
+body.dark .admin-tab:hover {
+  color: #8b0000;
+}
+
+body.dark .admin-tab.active {
+  color: #8b0000;
+  border-color: #8b0000;
+}
